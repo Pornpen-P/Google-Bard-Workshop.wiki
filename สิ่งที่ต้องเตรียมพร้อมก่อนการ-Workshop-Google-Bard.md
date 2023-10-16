@@ -1,6 +1,6 @@
 | Tool |  Version  |   Description  |
 | ----------- | ---------- | ----------- |
-| [Google Bard](https://bard.google.com/)    |   1.0.4   |  สิ่งที่พัฒนาขึ้นมาโดยบริษัท Google ถือเป็นอีกหนึ่ง AI Chatbot ที่เปิดตัวไปเมื่อต้นปี 2566  |
+| [Google Bard](https://bard.google.com/)    |   1.0.4   |  เป็น AI Chatbot ที่พัฒนาขึ้นมาโดยบริษัท Google เปิดตัวเมื่อต้นปี 2566  |
 
 
 ## วิธีการใช้ Google Bard 
